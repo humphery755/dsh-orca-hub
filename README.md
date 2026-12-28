@@ -273,7 +273,7 @@ Orca 较新版本（例如 1.4.321）的 `worker-start` / `worker-show` 响应�
 
 ## 兼容性
 
-- **DSH**：`0.2.2-rc.5` 及以上（`engines.dsh`：`>=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-rc.2 <0.4.0-0`）。
+- **DSH**：`0.2.2-rc.5` 及以上（`engines.dsh`：`>=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-rc.2 <0.5.0-0`）。
 - **Node.js**：`>=22.19.0`。
 - **Orca**：需可用的 `orca` CLI（支持 `--json`）；具体动作可用性随本机 Orca CLI 版本变化。
 - **系统**：Windows / macOS / Linux。Windows 下会自动查找 `%LOCALAPPDATA%\Programs\orca\resources\bin\orca.exe` 等默认安装位置。

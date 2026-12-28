@@ -273,7 +273,7 @@ The package bundles `skills/dsh-orca-hub-verification/SKILL.md`, dsh-orca-hub's 
 
 ## Compatibility
 
-- **DSH**: `0.2.2-rc.5` and above (`engines.dsh`: `>=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-rc.2 <0.4.0-0`).
+- **DSH**: `0.2.2-rc.5` and above (`engines.dsh`: `>=0.2.2-rc.5 <0.3.0-0 || >=0.3.0-rc.2 <0.5.0-0`).
 - **Node.js**: `>=22.19.0`.
 - **Orca**: a working `orca` CLI with `--json`; exact action availability follows your local Orca CLI version.
 - **OS**: Windows, macOS, and Linux. On Windows the adapter also probes default install paths such as `%LOCALAPPDATA%\Programs\orca\resources\bin\orca.exe`.
